@@ -5,7 +5,7 @@ I'm an Indie Developer based in Shenzhen, focusing on building profitable web pr
 - 🔭 I’m currently working on **My own SaaS projects**
 - 🌱 I’m currently learning **Next.js, Serverless Architecture & SEO**
 - 💬 Ask me about **Web Scraping, AI Integration & Indie Hacking**
-- 📫 How to reach me: **your_email@gmail.com**
+- 📫 How to reach me: *438247026@qq.com**
 
 ---
 
